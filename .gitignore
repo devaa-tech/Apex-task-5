@@ -1,0 +1,13 @@
+# XAMPP / OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Sensitive environment configs if any
+.env
+
+# Uploaded Files (Keep index.html placeholders)
+assets/uploads/profile/*
+!assets/uploads/profile/index.html
+assets/uploads/resumes/*
+!assets/uploads/resumes/index.html
